@@ -4,3 +4,4 @@ Welcome to the Research_work wiki!
 ![3](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/media/quick-create-portal/administrator-account.png)
 ![4](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/media/quick-create-portal/inbound-port-rules.png)
 ![5](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/media/quick-create-portal/portal-quick-start-9.png)
+![6](https://github.com/rgl/azure-content/raw/master/articles/virtual-machines/media/virtual-machines-linux-jupyter-notebook/azure-add-endpoint.png)
